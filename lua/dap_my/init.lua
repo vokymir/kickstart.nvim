@@ -1,6 +1,7 @@
 local adapters = {
 	codelldb = "codelldb",
 	netcoredbg = "netcoredbg",
+	debugpy = "debugpy",
 }
 
 require("mason-nvim-dap").setup({
