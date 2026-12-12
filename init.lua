@@ -11,4 +11,6 @@ require("mason-cleanup").run() -- after both domains have called .want()
 
 require("plugins.telescope")
 
+require("modules")
+
 require("git")
